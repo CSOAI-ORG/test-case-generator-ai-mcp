@@ -4,7 +4,7 @@ import urllib.error as _meter_urlerr
 """
 Test case generation and coverage analysis — MEOK AI Labs."""
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json
 import re
